@@ -183,7 +183,7 @@ export default function Header() {
             className=" items-center justify-center gap-3 rounded-full text-primary border-primary border-2 text-sm md:text-lg py-1 px-2 md:py-2 md:px-4 transition-colors flex"
           >
             <PhoneIcon />
-            <p className="">0659480700</p>
+            <p className="">065 94 80 700</p>
           </motion.button>
         </Link>
         <MobileMenu />

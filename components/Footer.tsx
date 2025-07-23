@@ -46,7 +46,7 @@ export default function Footer() {
               {" "}
               <a href="tel:+381659480700">
                 <p className="text-muted-foreground  hover:text-primary">
-                  Telefon: +38165 948 0700
+                  Telefon: +38165 94 80 700
                 </p>
               </a>
             </div>
